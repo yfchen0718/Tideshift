@@ -1,0 +1,62 @@
+{
+  "project": "TIDESHIFT / Tala Animation Pack V1.0",
+  "status": "Preliminary extracted frames, NOT final cleaned production sprites",
+  "frame_rate": 10,
+  "frame_size": [
+    910,
+    512
+  ],
+  "orientation": "As generated. Flip sprites in Unity if needed.",
+  "alpha_method": "Near-white, edge-connected removal; requires manual review of light clothing and translucent fins.",
+  "source_clips": {
+    "Human_Jump": {
+      "source": "2026-11-16 20:23:54.mp4",
+      "fps_original": 29.95,
+      "duration_seconds": 5.04,
+      "frames_exported": 50
+    },
+    "Human_To_Mermaid": {
+      "source": "2026-11-16 21:15:32.mp4",
+      "fps_original": 29.95,
+      "duration_seconds": 5.04,
+      "frames_exported": 50
+    },
+    "Mermaid_To_Human": {
+      "source": "2026-11-16 21:20:49.mp4",
+      "fps_original": 29.95,
+      "duration_seconds": 5.04,
+      "frames_exported": 50
+    },
+    "Mermaid_Swim_A": {
+      "source": "2026-11-16 21:20:57.mp4",
+      "fps_original": 29.95,
+      "duration_seconds": 5.04,
+      "frames_exported": 50
+    },
+    "Mermaid_Swim_B": {
+      "source": "2026-11-16 21:21:01.mp4",
+      "fps_original": 29.95,
+      "duration_seconds": 5.04,
+      "frames_exported": 50
+    },
+    "Mermaid_Idle": {
+      "source": "2026-11-16 21:21:06.mp4",
+      "fps_original": 29.95,
+      "duration_seconds": 5.04,
+      "frames_exported": 50
+    },
+    "Human_Run": {
+      "source": "2026-11-16 21:21:18.mp4",
+      "fps_original": 29.95,
+      "duration_seconds": 5.04,
+      "frames_exported": 50
+    },
+    "Human_Idle": {
+      "source": "2026-11-16 21:21:23.mp4",
+      "fps_original": 29.95,
+      "duration_seconds": 5.04,
+      "frames_exported": 50
+    }
+  },
+  "unity_notes": "Import as Sprite (2D and UI), Single per PNG, same Pixels Per Unit. Build animation clips from selected ranges. Do not use full five-second video for every game action. Inspect alignment and looping."
+}

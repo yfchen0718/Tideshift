@@ -1,0 +1,2797 @@
+{
+  "frames": [
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_000.png",
+      "offsetX": -0.585,
+      "offsetY": -0.005,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_001.png",
+      "offsetX": -0.655,
+      "offsetY": -0.0025,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_002.png",
+      "offsetX": -0.650912500000004,
+      "offsetY": 0.0,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_003.png",
+      "offsetX": -0.66,
+      "offsetY": 0.0075,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_004.png",
+      "offsetX": -0.6675,
+      "offsetY": 0.01,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_005.png",
+      "offsetX": -0.6825,
+      "offsetY": 0.0125,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_006.png",
+      "offsetX": -0.6916874999999982,
+      "offsetY": 0.01,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_007.png",
+      "offsetX": -0.6975,
+      "offsetY": 0.0075,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_008.png",
+      "offsetX": -0.6927375000000029,
+      "offsetY": 0.0025,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_009.png",
+      "offsetX": -0.685,
+      "offsetY": -0.0007625000000007275,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_010.png",
+      "offsetX": -0.6725,
+      "offsetY": -0.005,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_011.png",
+      "offsetX": -0.6625,
+      "offsetY": -0.005,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_012.png",
+      "offsetX": -0.6575,
+      "offsetY": -0.005,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_013.png",
+      "offsetX": -0.6525,
+      "offsetY": 0.0,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_014.png",
+      "offsetX": -0.655,
+      "offsetY": 0.002537499999998545,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_015.png",
+      "offsetX": -0.6675,
+      "offsetY": 0.01,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_016.png",
+      "offsetX": -0.68,
+      "offsetY": 0.0125,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_017.png",
+      "offsetX": -0.69,
+      "offsetY": 0.0125,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_018.png",
+      "offsetX": -0.695,
+      "offsetY": 0.0075,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_019.png",
+      "offsetX": -0.6925,
+      "offsetY": 0.005,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_020.png",
+      "offsetX": -0.6875,
+      "offsetY": -0.0025,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_021.png",
+      "offsetX": -0.6740250000000014,
+      "offsetY": -0.005,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_022.png",
+      "offsetX": -0.6675,
+      "offsetY": -0.005,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_023.png",
+      "offsetX": -0.655,
+      "offsetY": -0.005,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_024.png",
+      "offsetX": -0.652500000000004,
+      "offsetY": -0.0025,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_025.png",
+      "offsetX": -0.655,
+      "offsetY": 0.005,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_026.png",
+      "offsetX": -0.665,
+      "offsetY": 0.007574999999999932,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_027.png",
+      "offsetX": -0.6725,
+      "offsetY": 0.0075,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_028.png",
+      "offsetX": -0.6885000000000002,
+      "offsetY": 0.0125,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_029.png",
+      "offsetX": -0.695,
+      "offsetY": 0.01,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_030.png",
+      "offsetX": -0.693774999999996,
+      "offsetY": 0.005,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_031.png",
+      "offsetX": -0.69,
+      "offsetY": 0.0,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_032.png",
+      "offsetX": -0.6825,
+      "offsetY": -0.00430000000000291,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_033.png",
+      "offsetX": -0.67,
+      "offsetY": -0.004987499999997453,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_034.png",
+      "offsetX": -0.661899999999996,
+      "offsetY": -0.005,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_035.png",
+      "offsetX": -0.652500000000004,
+      "offsetY": -0.0009125000000000228,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_036.png",
+      "offsetX": -0.6525,
+      "offsetY": 0.003712500000001455,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_037.png",
+      "offsetX": -0.66,
+      "offsetY": 0.0075,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_038.png",
+      "offsetX": -0.6732625000000008,
+      "offsetY": 0.008262500000000728,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_039.png",
+      "offsetX": -0.685,
+      "offsetY": 0.009825000000000727,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_040.png",
+      "offsetX": -0.6925,
+      "offsetY": 0.005,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_041.png",
+      "offsetX": -0.680074999999988,
+      "offsetY": 0.0025,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_042.png",
+      "offsetX": -0.665,
+      "offsetY": 0.0025,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_043.png",
+      "offsetX": -0.6653750000000036,
+      "offsetY": 0.0,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_044.png",
+      "offsetX": -0.635,
+      "offsetY": 0.0025,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_045.png",
+      "offsetX": -0.635,
+      "offsetY": 0.005,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_046.png",
+      "offsetX": -0.64,
+      "offsetY": 0.0075,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_047.png",
+      "offsetX": -0.64,
+      "offsetY": 0.01,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_048.png",
+      "offsetX": -0.6461624999999913,
+      "offsetY": 0.0175,
+      "groundedOffsetY": 0.18000000000000016
+    },
+    {
+      "sequence": "Human_Idle",
+      "file": "Human_Idle_049.png",
+      "offsetX": -0.6625,
+      "offsetY": 0.0175,
+      "groundedOffsetY": 0.18000000000000016
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_000.png",
+      "offsetX": -0.76,
+      "offsetY": 0.07,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_001.png",
+      "offsetX": -0.7775,
+      "offsetY": 0.07,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_002.png",
+      "offsetX": -0.7756375000000025,
+      "offsetY": 0.07,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_003.png",
+      "offsetX": -0.7726375000000008,
+      "offsetY": 0.0675,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_004.png",
+      "offsetX": -0.7625,
+      "offsetY": 0.0675,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_005.png",
+      "offsetX": -0.6925,
+      "offsetY": 0.1175,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_006.png",
+      "offsetX": -0.6475,
+      "offsetY": 0.1725,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_007.png",
+      "offsetX": -0.6,
+      "offsetY": 0.22,
+      "groundedOffsetY": 0.16500000000000004
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_008.png",
+      "offsetX": -0.5651124999999957,
+      "offsetY": 0.2973875000000001,
+      "groundedOffsetY": 0.16500000000000004
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_009.png",
+      "offsetX": -0.57,
+      "offsetY": 0.344012500000008,
+      "groundedOffsetY": 0.16500000000000004
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_010.png",
+      "offsetX": -0.5625,
+      "offsetY": 0.38,
+      "groundedOffsetY": 0.16500000000000004
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_011.png",
+      "offsetX": -0.5884500000000026,
+      "offsetY": 0.365,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_012.png",
+      "offsetX": -0.5374625000000003,
+      "offsetY": 0.31,
+      "groundedOffsetY": 0.16500000000000004
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_013.png",
+      "offsetX": -0.475,
+      "offsetY": 0.1775,
+      "groundedOffsetY": 0.16500000000000004
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_014.png",
+      "offsetX": -0.504375,
+      "offsetY": 0.0825,
+      "groundedOffsetY": 0.16000000000000014
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_015.png",
+      "offsetX": -0.5475,
+      "offsetY": -0.01,
+      "groundedOffsetY": 0.1100000000000001
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_016.png",
+      "offsetX": -0.58,
+      "offsetY": -0.015,
+      "groundedOffsetY": 0.1200000000000001
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_017.png",
+      "offsetX": -0.5830500000000001,
+      "offsetY": -0.0275,
+      "groundedOffsetY": 0.10499999999999998
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_018.png",
+      "offsetX": -0.015,
+      "offsetY": -0.2675,
+      "groundedOffsetY": -0.3749999999999999
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_019.png",
+      "offsetX": -0.025,
+      "offsetY": -0.3,
+      "groundedOffsetY": -0.44499999999999995
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_020.png",
+      "offsetX": -0.03,
+      "offsetY": -0.3275,
+      "groundedOffsetY": -0.5049999999999999
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_021.png",
+      "offsetX": -0.04,
+      "offsetY": -0.34,
+      "groundedOffsetY": -0.5349999999999999
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_022.png",
+      "offsetX": -0.055,
+      "offsetY": -0.3475,
+      "groundedOffsetY": -0.5549999999999999
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_023.png",
+      "offsetX": -0.0725,
+      "offsetY": -0.3525,
+      "groundedOffsetY": -0.575
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_024.png",
+      "offsetX": -0.0825,
+      "offsetY": -0.3525,
+      "groundedOffsetY": -0.585
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_025.png",
+      "offsetX": -0.0925,
+      "offsetY": -0.3525,
+      "groundedOffsetY": -0.595
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_026.png",
+      "offsetX": -0.1,
+      "offsetY": -0.3425,
+      "groundedOffsetY": -0.5899999999999999
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_027.png",
+      "offsetX": -0.105,
+      "offsetY": -0.335,
+      "groundedOffsetY": -0.585
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_028.png",
+      "offsetX": -0.1125,
+      "offsetY": -0.3125,
+      "groundedOffsetY": -0.5599999999999998
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_029.png",
+      "offsetX": -0.115,
+      "offsetY": -0.29,
+      "groundedOffsetY": -0.5249999999999999
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_030.png",
+      "offsetX": -0.1125,
+      "offsetY": -0.21956249999999272,
+      "groundedOffsetY": -0.4099999999999999
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_031.png",
+      "offsetX": -0.105,
+      "offsetY": -0.1225,
+      "groundedOffsetY": -0.2499999999999999
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_032.png",
+      "offsetX": -0.0875,
+      "offsetY": 0.016587500000005095,
+      "groundedOffsetY": -0.02499999999999991
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_033.png",
+      "offsetX": -0.0525,
+      "offsetY": 0.165,
+      "groundedOffsetY": 0.15500000000000003
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_034.png",
+      "offsetX": -0.045,
+      "offsetY": 0.195,
+      "groundedOffsetY": 0.16500000000000004
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_035.png",
+      "offsetX": -0.555,
+      "offsetY": 0.2325,
+      "groundedOffsetY": 0.16500000000000004
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_036.png",
+      "offsetX": -0.565,
+      "offsetY": 0.265,
+      "groundedOffsetY": 0.16500000000000004
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_037.png",
+      "offsetX": -0.5666250000000036,
+      "offsetY": 0.3075,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_038.png",
+      "offsetX": -0.5875,
+      "offsetY": 0.3425,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_039.png",
+      "offsetX": -0.595,
+      "offsetY": 0.31,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_040.png",
+      "offsetX": -0.6175,
+      "offsetY": 0.2475,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_041.png",
+      "offsetX": -0.6375,
+      "offsetY": 0.2025,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_042.png",
+      "offsetX": -0.66,
+      "offsetY": 0.165,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_043.png",
+      "offsetX": -0.695,
+      "offsetY": 0.12,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_044.png",
+      "offsetX": -0.735,
+      "offsetY": 0.1,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_045.png",
+      "offsetX": -0.765,
+      "offsetY": 0.08,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_046.png",
+      "offsetX": -0.7865250000000015,
+      "offsetY": 0.075,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_047.png",
+      "offsetX": -0.7975,
+      "offsetY": 0.0725,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_048.png",
+      "offsetX": -0.8077999999999974,
+      "offsetY": 0.07,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Jump",
+      "file": "Human_Jump_049.png",
+      "offsetX": -0.805,
+      "offsetY": 0.07,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_000.png",
+      "offsetX": 0.2525,
+      "offsetY": 0.015425000000000182,
+      "groundedOffsetY": 0.16500000000000004
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_001.png",
+      "offsetX": 0.2475,
+      "offsetY": 0.0475,
+      "groundedOffsetY": 0.18000000000000016
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_002.png",
+      "offsetX": 0.235,
+      "offsetY": 0.06,
+      "groundedOffsetY": 0.18000000000000016
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_003.png",
+      "offsetX": 0.165,
+      "offsetY": 0.03,
+      "groundedOffsetY": 0.16500000000000004
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_004.png",
+      "offsetX": 0.3075,
+      "offsetY": -0.025,
+      "groundedOffsetY": 0.09000000000000008
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_005.png",
+      "offsetX": 0.2575,
+      "offsetY": 0.025,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_006.png",
+      "offsetX": 0.295,
+      "offsetY": 0.0525,
+      "groundedOffsetY": 0.18000000000000016
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_007.png",
+      "offsetX": 0.13,
+      "offsetY": 0.0575,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_008.png",
+      "offsetX": 0.23,
+      "offsetY": 0.015,
+      "groundedOffsetY": 0.15000000000000013
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_009.png",
+      "offsetX": 0.2675,
+      "offsetY": -0.0125,
+      "groundedOffsetY": 0.11499999999999999
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_010.png",
+      "offsetX": 0.285,
+      "offsetY": 0.0325,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_011.png",
+      "offsetX": 0.2825,
+      "offsetY": 0.0625,
+      "groundedOffsetY": 0.18000000000000016
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_012.png",
+      "offsetX": 0.1175,
+      "offsetY": 0.055,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_013.png",
+      "offsetX": 0.2775,
+      "offsetY": 0.0,
+      "groundedOffsetY": 0.13000000000000012
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_014.png",
+      "offsetX": 0.2325,
+      "offsetY": 0.0125,
+      "groundedOffsetY": 0.16500000000000004
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_015.png",
+      "offsetX": 0.255,
+      "offsetY": 0.055,
+      "groundedOffsetY": 0.18000000000000016
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_016.png",
+      "offsetX": 0.15051249999999983,
+      "offsetY": 0.0575,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_017.png",
+      "offsetX": 0.17,
+      "offsetY": 0.0275,
+      "groundedOffsetY": 0.16500000000000004
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_018.png",
+      "offsetX": 0.235,
+      "offsetY": 0.01,
+      "groundedOffsetY": 0.16000000000000014
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_019.png",
+      "offsetX": 0.2875,
+      "offsetY": 0.0425,
+      "groundedOffsetY": 0.18000000000000016
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_020.png",
+      "offsetX": 0.105,
+      "offsetY": 0.0575,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_021.png",
+      "offsetX": 0.1875,
+      "offsetY": 0.02,
+      "groundedOffsetY": 0.15500000000000003
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_022.png",
+      "offsetX": 0.225,
+      "offsetY": -0.0075,
+      "groundedOffsetY": 0.125
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_023.png",
+      "offsetX": 0.25266250000000584,
+      "offsetY": 0.0475,
+      "groundedOffsetY": 0.18000000000000016
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_024.png",
+      "offsetX": 0.2225,
+      "offsetY": 0.0625,
+      "groundedOffsetY": 0.18000000000000016
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_025.png",
+      "offsetX": 0.2175,
+      "offsetY": 0.02,
+      "groundedOffsetY": 0.16000000000000014
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_026.png",
+      "offsetX": 0.23,
+      "offsetY": -0.0025,
+      "groundedOffsetY": 0.135
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_027.png",
+      "offsetX": 0.2825,
+      "offsetY": 0.035,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_028.png",
+      "offsetX": 0.145,
+      "offsetY": 0.0625,
+      "groundedOffsetY": 0.18000000000000016
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_029.png",
+      "offsetX": 0.165,
+      "offsetY": 0.0275,
+      "groundedOffsetY": 0.16000000000000014
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_030.png",
+      "offsetX": 0.235,
+      "offsetY": 0.01,
+      "groundedOffsetY": 0.16000000000000014
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_031.png",
+      "offsetX": 0.2275,
+      "offsetY": 0.0475,
+      "groundedOffsetY": 0.18000000000000016
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_032.png",
+      "offsetX": 0.225,
+      "offsetY": 0.06,
+      "groundedOffsetY": 0.18000000000000016
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_033.png",
+      "offsetX": 0.2225,
+      "offsetY": 0.0125,
+      "groundedOffsetY": 0.15000000000000013
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_034.png",
+      "offsetX": 0.22,
+      "offsetY": 0.01,
+      "groundedOffsetY": 0.16000000000000014
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_035.png",
+      "offsetX": 0.245,
+      "offsetY": 0.055,
+      "groundedOffsetY": 0.18000000000000016
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_036.png",
+      "offsetX": 0.0925,
+      "offsetY": 0.055,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_037.png",
+      "offsetX": 0.195,
+      "offsetY": 0.025,
+      "groundedOffsetY": 0.16000000000000014
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_038.png",
+      "offsetX": 0.245,
+      "offsetY": 0.015,
+      "groundedOffsetY": 0.16500000000000004
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_039.png",
+      "offsetX": 0.245,
+      "offsetY": 0.0625,
+      "groundedOffsetY": 0.18000000000000016
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_040.png",
+      "offsetX": 0.09881249999999994,
+      "offsetY": 0.0475,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_041.png",
+      "offsetX": 0.23,
+      "offsetY": 0.005,
+      "groundedOffsetY": 0.14000000000000012
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_042.png",
+      "offsetX": 0.2275,
+      "offsetY": 0.0075,
+      "groundedOffsetY": 0.15500000000000003
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_043.png",
+      "offsetX": 0.265,
+      "offsetY": 0.0575,
+      "groundedOffsetY": 0.18000000000000016
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_044.png",
+      "offsetX": 0.0875,
+      "offsetY": 0.05,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_045.png",
+      "offsetX": 0.23,
+      "offsetY": -0.01,
+      "groundedOffsetY": 0.1200000000000001
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_046.png",
+      "offsetX": 0.27,
+      "offsetY": 0.0225,
+      "groundedOffsetY": 0.16500000000000004
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_047.png",
+      "offsetX": 0.24,
+      "offsetY": 0.0575,
+      "groundedOffsetY": 0.18000000000000016
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_048.png",
+      "offsetX": 0.12,
+      "offsetY": 0.04,
+      "groundedOffsetY": 0.17000000000000015
+    },
+    {
+      "sequence": "Human_Run",
+      "file": "Human_Run_049.png",
+      "offsetX": 0.2575,
+      "offsetY": -0.0075,
+      "groundedOffsetY": 0.11499999999999999
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_000.png",
+      "offsetX": 0.835,
+      "offsetY": 0.075,
+      "groundedOffsetY": 0.2450000000000001
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_001.png",
+      "offsetX": 0.785,
+      "offsetY": 0.095,
+      "groundedOffsetY": 0.24
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_002.png",
+      "offsetX": 0.745,
+      "offsetY": 0.21,
+      "groundedOffsetY": 0.24
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_003.png",
+      "offsetX": 0.605,
+      "offsetY": 0.44,
+      "groundedOffsetY": 0.2450000000000001
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_004.png",
+      "offsetX": 0.3375,
+      "offsetY": 0.415,
+      "groundedOffsetY": 0.2450000000000001
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_005.png",
+      "offsetX": 0.13981250000000728,
+      "offsetY": 0.1675,
+      "groundedOffsetY": 0.22999999999999998
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_006.png",
+      "offsetX": 0.1275,
+      "offsetY": 0.065,
+      "groundedOffsetY": 0.2200000000000002
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_007.png",
+      "offsetX": 0.1225,
+      "offsetY": -0.015,
+      "groundedOffsetY": 0.15500000000000003
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_008.png",
+      "offsetX": 0.17,
+      "offsetY": -0.2325,
+      "groundedOffsetY": -0.2599999999999999
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_009.png",
+      "offsetX": 0.22,
+      "offsetY": -0.36104999999999565,
+      "groundedOffsetY": -0.5599999999999998
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_010.png",
+      "offsetX": 0.2875,
+      "offsetY": -0.39,
+      "groundedOffsetY": -0.74
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_011.png",
+      "offsetX": 0.3075,
+      "offsetY": -0.2575,
+      "groundedOffsetY": -0.5599999999999998
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_012.png",
+      "offsetX": 0.3075,
+      "offsetY": -0.13819999999999993,
+      "groundedOffsetY": -0.3999999999999999
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_013.png",
+      "offsetX": -0.2225,
+      "offsetY": 0.16,
+      "groundedOffsetY": 0.19500000000000006
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_014.png",
+      "offsetX": -0.2098874999999998,
+      "offsetY": 0.06,
+      "groundedOffsetY": 0.040000000000000036
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_015.png",
+      "offsetX": -0.1225,
+      "offsetY": 0.0925,
+      "groundedOffsetY": 0.11499999999999999
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_016.png",
+      "offsetX": -0.1525,
+      "offsetY": 0.1425,
+      "groundedOffsetY": 0.18500000000000005
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_017.png",
+      "offsetX": -0.07383750000000873,
+      "offsetY": 0.1775,
+      "groundedOffsetY": 0.2100000000000002
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_018.png",
+      "offsetX": -0.05301249999999982,
+      "offsetY": 0.24,
+      "groundedOffsetY": 0.20500000000000007
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_019.png",
+      "offsetX": -0.06,
+      "offsetY": 0.135,
+      "groundedOffsetY": 0.21500000000000008
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_020.png",
+      "offsetX": 0.2125,
+      "offsetY": -0.0025,
+      "groundedOffsetY": 0.18500000000000005
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_021.png",
+      "offsetX": 0.185,
+      "offsetY": 0.0,
+      "groundedOffsetY": 0.19500000000000006
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_022.png",
+      "offsetX": 0.1925,
+      "offsetY": -0.0175,
+      "groundedOffsetY": 0.18500000000000005
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_023.png",
+      "offsetX": 0.1675,
+      "offsetY": -0.0325,
+      "groundedOffsetY": 0.0950000000000002
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_024.png",
+      "offsetX": 0.17,
+      "offsetY": 0.0375,
+      "groundedOffsetY": 0.2350000000000001
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_025.png",
+      "offsetX": 0.16,
+      "offsetY": 0.2675,
+      "groundedOffsetY": 0.2450000000000001
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_026.png",
+      "offsetX": 0.21,
+      "offsetY": 0.3575,
+      "groundedOffsetY": 0.24
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_027.png",
+      "offsetX": 0.4675,
+      "offsetY": 0.3425,
+      "groundedOffsetY": 0.2100000000000002
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_028.png",
+      "offsetX": 0.47638749999999985,
+      "offsetY": 0.18,
+      "groundedOffsetY": -0.02499999999999991
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_029.png",
+      "offsetX": 0.4275,
+      "offsetY": 0.205,
+      "groundedOffsetY": 0.0950000000000002
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_030.png",
+      "offsetX": 0.4025,
+      "offsetY": 0.225,
+      "groundedOffsetY": 0.19500000000000006
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_031.png",
+      "offsetX": 0.425,
+      "offsetY": 0.2475,
+      "groundedOffsetY": 0.2200000000000002
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_032.png",
+      "offsetX": 0.4325,
+      "offsetY": 0.2775,
+      "groundedOffsetY": 0.2250000000000001
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_033.png",
+      "offsetX": 0.3925,
+      "offsetY": 0.3025,
+      "groundedOffsetY": 0.2250000000000001
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_034.png",
+      "offsetX": 0.44,
+      "offsetY": 0.3125,
+      "groundedOffsetY": 0.2200000000000002
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_035.png",
+      "offsetX": 0.4853874999999971,
+      "offsetY": 0.245,
+      "groundedOffsetY": 0.16500000000000004
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_036.png",
+      "offsetX": 0.3875,
+      "offsetY": 0.12,
+      "groundedOffsetY": -0.05499999999999994
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_037.png",
+      "offsetX": 0.365,
+      "offsetY": 0.1,
+      "groundedOffsetY": -0.04999999999999993
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_038.png",
+      "offsetX": 0.325,
+      "offsetY": 0.095,
+      "groundedOffsetY": -0.014999999999999902
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_039.png",
+      "offsetX": 0.3575,
+      "offsetY": 0.1425,
+      "groundedOffsetY": 0.07000000000000006
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_040.png",
+      "offsetX": 0.245,
+      "offsetY": 0.225,
+      "groundedOffsetY": 0.16000000000000014
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_041.png",
+      "offsetX": 0.165,
+      "offsetY": 0.2375,
+      "groundedOffsetY": 0.125
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_042.png",
+      "offsetX": 0.2075,
+      "offsetY": 0.2225,
+      "groundedOffsetY": 0.050000000000000044
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_043.png",
+      "offsetX": 0.3,
+      "offsetY": 0.0775,
+      "groundedOffsetY": -0.2499999999999999
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_044.png",
+      "offsetX": 0.275,
+      "offsetY": -0.04,
+      "groundedOffsetY": -0.44499999999999995
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_045.png",
+      "offsetX": 0.2975,
+      "offsetY": -0.0725,
+      "groundedOffsetY": -0.3949999999999999
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_046.png",
+      "offsetX": 0.265,
+      "offsetY": -0.0075,
+      "groundedOffsetY": -0.30499999999999994
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_047.png",
+      "offsetX": 0.2225,
+      "offsetY": 0.0375,
+      "groundedOffsetY": -0.18999999999999995
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_048.png",
+      "offsetX": 0.26383749999999995,
+      "offsetY": 0.07,
+      "groundedOffsetY": -0.06999999999999995
+    },
+    {
+      "sequence": "Human_To_Mermaid",
+      "file": "Human_To_Mermaid_049.png",
+      "offsetX": 0.3,
+      "offsetY": 0.1025,
+      "groundedOffsetY": 0.015000000000000124
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_000.png",
+      "offsetX": 0.2375,
+      "offsetY": 0.0525,
+      "groundedOffsetY": 0.14500000000000002
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_001.png",
+      "offsetX": 0.2375,
+      "offsetY": 0.0475,
+      "groundedOffsetY": 0.14500000000000002
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_002.png",
+      "offsetX": 0.2475,
+      "offsetY": 0.0425,
+      "groundedOffsetY": 0.14500000000000002
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_003.png",
+      "offsetX": 0.2375,
+      "offsetY": 0.035,
+      "groundedOffsetY": 0.14000000000000012
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_004.png",
+      "offsetX": 0.23,
+      "offsetY": 0.035,
+      "groundedOffsetY": 0.14500000000000002
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_005.png",
+      "offsetX": 0.235,
+      "offsetY": 0.0325,
+      "groundedOffsetY": 0.14500000000000002
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_006.png",
+      "offsetX": 0.235,
+      "offsetY": 0.0325,
+      "groundedOffsetY": 0.14000000000000012
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_007.png",
+      "offsetX": 0.24,
+      "offsetY": 0.0325,
+      "groundedOffsetY": 0.14000000000000012
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_009.png",
+      "offsetX": 0.2575,
+      "offsetY": 0.03,
+      "groundedOffsetY": 0.135
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_010.png",
+      "offsetX": 0.2675,
+      "offsetY": 0.025,
+      "groundedOffsetY": 0.13000000000000012
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_011.png",
+      "offsetX": 0.2725,
+      "offsetY": 0.02,
+      "groundedOffsetY": 0.13000000000000012
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_012.png",
+      "offsetX": 0.2725,
+      "offsetY": 0.0125,
+      "groundedOffsetY": 0.125
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_013.png",
+      "offsetX": 0.275,
+      "offsetY": 0.005,
+      "groundedOffsetY": 0.125
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_014.png",
+      "offsetX": 0.27245000000002617,
+      "offsetY": -0.0025,
+      "groundedOffsetY": 0.1200000000000001
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_015.png",
+      "offsetX": 0.2725,
+      "offsetY": -0.005,
+      "groundedOffsetY": 0.125
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_016.png",
+      "offsetX": 0.2725,
+      "offsetY": -0.0075,
+      "groundedOffsetY": 0.1200000000000001
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_017.png",
+      "offsetX": 0.2725,
+      "offsetY": -0.0075,
+      "groundedOffsetY": 0.1200000000000001
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_018.png",
+      "offsetX": 0.2775,
+      "offsetY": 0.0,
+      "groundedOffsetY": 0.1200000000000001
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_019.png",
+      "offsetX": 0.2775,
+      "offsetY": 0.01,
+      "groundedOffsetY": 0.13000000000000012
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_020.png",
+      "offsetX": 0.275,
+      "offsetY": 0.015,
+      "groundedOffsetY": 0.1200000000000001
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_021.png",
+      "offsetX": 0.27,
+      "offsetY": 0.025,
+      "groundedOffsetY": 0.125
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_022.png",
+      "offsetX": 0.27,
+      "offsetY": 0.03,
+      "groundedOffsetY": 0.125
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_023.png",
+      "offsetX": 0.2625,
+      "offsetY": 0.0425,
+      "groundedOffsetY": 0.13000000000000012
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_024.png",
+      "offsetX": 0.26,
+      "offsetY": 0.0525,
+      "groundedOffsetY": 0.14000000000000012
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_025.png",
+      "offsetX": 0.26,
+      "offsetY": 0.0525,
+      "groundedOffsetY": 0.135
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_026.png",
+      "offsetX": 0.255,
+      "offsetY": 0.0525,
+      "groundedOffsetY": 0.14000000000000012
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_027.png",
+      "offsetX": 0.2475,
+      "offsetY": 0.0525,
+      "groundedOffsetY": 0.14000000000000012
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_028.png",
+      "offsetX": 0.2275,
+      "offsetY": 0.0475,
+      "groundedOffsetY": 0.14500000000000002
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_029.png",
+      "offsetX": 0.2275,
+      "offsetY": 0.0425,
+      "groundedOffsetY": 0.14500000000000002
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_030.png",
+      "offsetX": 0.2325,
+      "offsetY": 0.0375,
+      "groundedOffsetY": 0.14500000000000002
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_031.png",
+      "offsetX": 0.2275,
+      "offsetY": 0.0375,
+      "groundedOffsetY": 0.14500000000000002
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_032.png",
+      "offsetX": 0.235,
+      "offsetY": 0.035,
+      "groundedOffsetY": 0.14500000000000002
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_033.png",
+      "offsetX": 0.2375,
+      "offsetY": 0.035,
+      "groundedOffsetY": 0.15000000000000013
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_034.png",
+      "offsetX": 0.24,
+      "offsetY": 0.035,
+      "groundedOffsetY": 0.14500000000000002
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_035.png",
+      "offsetX": 0.25,
+      "offsetY": 0.0325,
+      "groundedOffsetY": 0.14000000000000012
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_036.png",
+      "offsetX": 0.26,
+      "offsetY": 0.03157499999999999,
+      "groundedOffsetY": 0.135
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_037.png",
+      "offsetX": 0.2625,
+      "offsetY": 0.03,
+      "groundedOffsetY": 0.135
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_038.png",
+      "offsetX": 0.2725,
+      "offsetY": 0.025,
+      "groundedOffsetY": 0.13000000000000012
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_039.png",
+      "offsetX": 0.275,
+      "offsetY": 0.02,
+      "groundedOffsetY": 0.125
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_040.png",
+      "offsetX": 0.2775,
+      "offsetY": 0.0125,
+      "groundedOffsetY": 0.125
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_041.png",
+      "offsetX": 0.27,
+      "offsetY": 0.0075,
+      "groundedOffsetY": 0.125
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_042.png",
+      "offsetX": 0.27,
+      "offsetY": 0.0075,
+      "groundedOffsetY": 0.135
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_043.png",
+      "offsetX": 0.275,
+      "offsetY": 0.0,
+      "groundedOffsetY": 0.125
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_044.png",
+      "offsetX": 0.2725,
+      "offsetY": -0.0025,
+      "groundedOffsetY": 0.125
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_045.png",
+      "offsetX": 0.2725,
+      "offsetY": -0.0025,
+      "groundedOffsetY": 0.125
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_046.png",
+      "offsetX": 0.2725,
+      "offsetY": -0.0025,
+      "groundedOffsetY": 0.1200000000000001
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_047.png",
+      "offsetX": 0.2675,
+      "offsetY": 0.0025,
+      "groundedOffsetY": 0.1200000000000001
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_048.png",
+      "offsetX": 0.2725,
+      "offsetY": 0.0125,
+      "groundedOffsetY": 0.125
+    },
+    {
+      "sequence": "Mermaid_Idle",
+      "file": "Mermaid_Idle_049.png",
+      "offsetX": 0.275,
+      "offsetY": 0.02,
+      "groundedOffsetY": 0.125
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_000.png",
+      "offsetX": 0.8425,
+      "offsetY": 0.085,
+      "groundedOffsetY": 0.24
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_001.png",
+      "offsetX": 0.8425,
+      "offsetY": 0.0725,
+      "groundedOffsetY": 0.22999999999999998
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_002.png",
+      "offsetX": 0.8525,
+      "offsetY": 0.065,
+      "groundedOffsetY": 0.2250000000000001
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_003.png",
+      "offsetX": 0.8525,
+      "offsetY": 0.0425,
+      "groundedOffsetY": 0.19000000000000017
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_004.png",
+      "offsetX": 0.8575,
+      "offsetY": 0.025,
+      "groundedOffsetY": 0.15000000000000013
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_005.png",
+      "offsetX": 0.875,
+      "offsetY": 0.0225,
+      "groundedOffsetY": 0.13000000000000012
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_006.png",
+      "offsetX": 0.8875,
+      "offsetY": 0.0175,
+      "groundedOffsetY": 0.0950000000000002
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_007.png",
+      "offsetX": 0.8975,
+      "offsetY": -0.015,
+      "groundedOffsetY": 0.0050000000000001155
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_008.png",
+      "offsetX": 0.9125,
+      "offsetY": -0.055,
+      "groundedOffsetY": -0.11499999999999988
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_009.png",
+      "offsetX": 0.91,
+      "offsetY": -0.045,
+      "groundedOffsetY": -0.11499999999999988
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_010.png",
+      "offsetX": 0.895,
+      "offsetY": 0.005,
+      "groundedOffsetY": -0.03499999999999992
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_011.png",
+      "offsetX": 0.8575,
+      "offsetY": 0.0425,
+      "groundedOffsetY": 0.040000000000000036
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_012.png",
+      "offsetX": 0.7975,
+      "offsetY": 0.0775,
+      "groundedOffsetY": 0.11499999999999999
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_013.png",
+      "offsetX": 0.655,
+      "offsetY": 0.1325,
+      "groundedOffsetY": 0.24
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_014.png",
+      "offsetX": 0.54,
+      "offsetY": 0.13,
+      "groundedOffsetY": 0.25
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_015.png",
+      "offsetX": 0.33,
+      "offsetY": 0.12,
+      "groundedOffsetY": 0.25
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_016.png",
+      "offsetX": 0.0825,
+      "offsetY": 0.1175,
+      "groundedOffsetY": 0.25
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_017.png",
+      "offsetX": -0.1525,
+      "offsetY": 0.13,
+      "groundedOffsetY": 0.25
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_018.png",
+      "offsetX": -0.22,
+      "offsetY": 0.21,
+      "groundedOffsetY": 0.25
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_019.png",
+      "offsetX": -0.11,
+      "offsetY": 0.2825,
+      "groundedOffsetY": 0.25
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_020.png",
+      "offsetX": 0.07263750000001892,
+      "offsetY": 0.33,
+      "groundedOffsetY": 0.25
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_021.png",
+      "offsetX": 0.245,
+      "offsetY": 0.3475,
+      "groundedOffsetY": 0.22999999999999998
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_022.png",
+      "offsetX": 0.245,
+      "offsetY": 0.165,
+      "groundedOffsetY": 0.025000000000000133
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_023.png",
+      "offsetX": 0.3575,
+      "offsetY": -0.2475,
+      "groundedOffsetY": -0.4049999999999999
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_024.png",
+      "offsetX": 0.3825,
+      "offsetY": -0.3375,
+      "groundedOffsetY": -0.6249999999999999
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_025.png",
+      "offsetX": 0.365,
+      "offsetY": -0.26,
+      "groundedOffsetY": -0.5199999999999999
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_026.png",
+      "offsetX": 0.36,
+      "offsetY": -0.055,
+      "groundedOffsetY": -0.23499999999999988
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_027.png",
+      "offsetX": 0.355,
+      "offsetY": 0.2325,
+      "groundedOffsetY": 0.03500000000000014
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_028.png",
+      "offsetX": 0.38,
+      "offsetY": 0.31,
+      "groundedOffsetY": 0.16000000000000014
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_029.png",
+      "offsetX": 0.335,
+      "offsetY": 0.245,
+      "groundedOffsetY": 0.020000000000000018
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_030.png",
+      "offsetX": 0.2625,
+      "offsetY": 0.0375,
+      "groundedOffsetY": -0.10499999999999987
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_031.png",
+      "offsetX": 0.3275,
+      "offsetY": -0.17,
+      "groundedOffsetY": -0.30499999999999994
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_032.png",
+      "offsetX": 0.3675,
+      "offsetY": -0.34,
+      "groundedOffsetY": -0.595
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_033.png",
+      "offsetX": 0.375,
+      "offsetY": -0.2975,
+      "groundedOffsetY": -0.6099999999999999
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_034.png",
+      "offsetX": 0.36563750000001166,
+      "offsetY": -0.175,
+      "groundedOffsetY": -0.3749999999999999
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_035.png",
+      "offsetX": 0.3575,
+      "offsetY": 0.2125,
+      "groundedOffsetY": 0.015000000000000124
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_036.png",
+      "offsetX": 0.3625,
+      "offsetY": 0.305,
+      "groundedOffsetY": 0.15000000000000013
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_037.png",
+      "offsetX": 0.37,
+      "offsetY": 0.2981125,
+      "groundedOffsetY": 0.14000000000000012
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_038.png",
+      "offsetX": 0.2475,
+      "offsetY": 0.1125,
+      "groundedOffsetY": -0.08999999999999986
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_039.png",
+      "offsetX": 0.3075,
+      "offsetY": -0.0275,
+      "groundedOffsetY": -0.1449999999999999
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_040.png",
+      "offsetX": 0.375,
+      "offsetY": -0.33,
+      "groundedOffsetY": -0.565
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_041.png",
+      "offsetX": 0.3775,
+      "offsetY": -0.29,
+      "groundedOffsetY": -0.6099999999999999
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_042.png",
+      "offsetX": 0.37,
+      "offsetY": -0.2575,
+      "groundedOffsetY": -0.5149999999999999
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_043.png",
+      "offsetX": 0.36,
+      "offsetY": 0.0725,
+      "groundedOffsetY": -0.10999999999999988
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_044.png",
+      "offsetX": 0.3575,
+      "offsetY": 0.2825,
+      "groundedOffsetY": 0.10000000000000009
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_045.png",
+      "offsetX": 0.3725,
+      "offsetY": 0.3025,
+      "groundedOffsetY": 0.15000000000000013
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_046.png",
+      "offsetX": 0.34,
+      "offsetY": 0.21,
+      "groundedOffsetY": -0.05499999999999994
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_047.png",
+      "offsetX": 0.245,
+      "offsetY": 0.1075,
+      "groundedOffsetY": -0.04999999999999993
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_048.png",
+      "offsetX": 0.35492500000000293,
+      "offsetY": -0.1625,
+      "groundedOffsetY": -0.2649999999999999
+    },
+    {
+      "sequence": "Mermaid_Swim_A",
+      "file": "Mermaid_Swim_A_049.png",
+      "offsetX": 0.3525,
+      "offsetY": -0.325,
+      "groundedOffsetY": -0.565
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_000.png",
+      "offsetX": 0.1,
+      "offsetY": 0.1475,
+      "groundedOffsetY": -0.11999999999999988
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_001.png",
+      "offsetX": 0.0975,
+      "offsetY": 0.0375,
+      "groundedOffsetY": -0.23999999999999988
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_002.png",
+      "offsetX": 0.125,
+      "offsetY": -0.1,
+      "groundedOffsetY": -0.41999999999999993
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_003.png",
+      "offsetX": 0.1525,
+      "offsetY": -0.1575,
+      "groundedOffsetY": -0.42499999999999993
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_004.png",
+      "offsetX": 0.1675,
+      "offsetY": -0.1725,
+      "groundedOffsetY": -0.41999999999999993
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_005.png",
+      "offsetX": 0.1675,
+      "offsetY": -0.15,
+      "groundedOffsetY": -0.3999999999999999
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_006.png",
+      "offsetX": 0.1575,
+      "offsetY": -0.1125,
+      "groundedOffsetY": -0.3749999999999999
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_007.png",
+      "offsetX": 0.1325,
+      "offsetY": -0.08,
+      "groundedOffsetY": -0.3749999999999999
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_008.png",
+      "offsetX": 0.09,
+      "offsetY": -0.02,
+      "groundedOffsetY": -0.30999999999999994
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_009.png",
+      "offsetX": 0.0675,
+      "offsetY": 0.05,
+      "groundedOffsetY": -0.19999999999999996
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_010.png",
+      "offsetX": 0.0825,
+      "offsetY": 0.14,
+      "groundedOffsetY": -0.06499999999999995
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_011.png",
+      "offsetX": 0.115,
+      "offsetY": 0.2,
+      "groundedOffsetY": 0.030000000000000027
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_012.png",
+      "offsetX": 0.14,
+      "offsetY": 0.2375,
+      "groundedOffsetY": 0.09000000000000008
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_013.png",
+      "offsetX": 0.155,
+      "offsetY": 0.2475,
+      "groundedOffsetY": 0.09000000000000008
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_014.png",
+      "offsetX": 0.1625,
+      "offsetY": 0.24654999999998836,
+      "groundedOffsetY": 0.07000000000000006
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_015.png",
+      "offsetX": 0.1425,
+      "offsetY": 0.205,
+      "groundedOffsetY": -0.02499999999999991
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_016.png",
+      "offsetX": 0.095,
+      "offsetY": 0.2,
+      "groundedOffsetY": -0.04499999999999993
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_017.png",
+      "offsetX": 0.0825,
+      "offsetY": 0.1075,
+      "groundedOffsetY": -0.16999999999999993
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_018.png",
+      "offsetX": 0.1125,
+      "offsetY": -0.075,
+      "groundedOffsetY": -0.3849999999999999
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_019.png",
+      "offsetX": 0.135,
+      "offsetY": -0.1425,
+      "groundedOffsetY": -0.42999999999999994
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_020.png",
+      "offsetX": 0.16,
+      "offsetY": -0.1675,
+      "groundedOffsetY": -0.4149999999999999
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_021.png",
+      "offsetX": 0.165,
+      "offsetY": -0.155,
+      "groundedOffsetY": -0.3999999999999999
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_022.png",
+      "offsetX": 0.155,
+      "offsetY": -0.12710000000000007,
+      "groundedOffsetY": -0.3899999999999999
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_023.png",
+      "offsetX": 0.1275,
+      "offsetY": -0.075,
+      "groundedOffsetY": -0.3749999999999999
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_024.png",
+      "offsetX": 0.095,
+      "offsetY": -0.0375,
+      "groundedOffsetY": -0.34499999999999986
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_025.png",
+      "offsetX": 0.065,
+      "offsetY": 0.065,
+      "groundedOffsetY": -0.17999999999999994
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_026.png",
+      "offsetX": 0.07912499999999995,
+      "offsetY": 0.13,
+      "groundedOffsetY": -0.07999999999999996
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_027.png",
+      "offsetX": 0.11,
+      "offsetY": 0.195,
+      "groundedOffsetY": 0.020000000000000018
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_028.png",
+      "offsetX": 0.145,
+      "offsetY": 0.2475,
+      "groundedOffsetY": 0.10499999999999998
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_029.png",
+      "offsetX": 0.1575,
+      "offsetY": 0.255,
+      "groundedOffsetY": 0.10499999999999998
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_030.png",
+      "offsetX": 0.1675,
+      "offsetY": 0.2425,
+      "groundedOffsetY": 0.06000000000000005
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_031.png",
+      "offsetX": 0.145,
+      "offsetY": 0.2175,
+      "groundedOffsetY": 0.0
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_032.png",
+      "offsetX": 0.095,
+      "offsetY": 0.1975,
+      "groundedOffsetY": -0.04999999999999993
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_033.png",
+      "offsetX": 0.0875,
+      "offsetY": 0.0425,
+      "groundedOffsetY": -0.22999999999999987
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_034.png",
+      "offsetX": 0.115,
+      "offsetY": -0.1,
+      "groundedOffsetY": -0.4149999999999999
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_035.png",
+      "offsetX": 0.1525,
+      "offsetY": -0.1625,
+      "groundedOffsetY": -0.41999999999999993
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_036.png",
+      "offsetX": 0.1675,
+      "offsetY": -0.17,
+      "groundedOffsetY": -0.4099999999999999
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_037.png",
+      "offsetX": 0.1625,
+      "offsetY": -0.155,
+      "groundedOffsetY": -0.3999999999999999
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_038.png",
+      "offsetX": 0.1525,
+      "offsetY": -0.0975,
+      "groundedOffsetY": -0.3749999999999999
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_039.png",
+      "offsetX": 0.1125,
+      "offsetY": -0.0675,
+      "groundedOffsetY": -0.3849999999999999
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_040.png",
+      "offsetX": 0.075,
+      "offsetY": 0.0125,
+      "groundedOffsetY": -0.2499999999999999
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_041.png",
+      "offsetX": 0.0625,
+      "offsetY": 0.085,
+      "groundedOffsetY": -0.15499999999999992
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_042.png",
+      "offsetX": 0.0875,
+      "offsetY": 0.1475,
+      "groundedOffsetY": -0.04999999999999993
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_043.png",
+      "offsetX": 0.13,
+      "offsetY": 0.23,
+      "groundedOffsetY": 0.07500000000000018
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_044.png",
+      "offsetX": 0.145,
+      "offsetY": 0.25,
+      "groundedOffsetY": 0.10499999999999998
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_045.png",
+      "offsetX": 0.1625,
+      "offsetY": 0.25,
+      "groundedOffsetY": 0.08500000000000019
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_046.png",
+      "offsetX": 0.1625,
+      "offsetY": 0.24,
+      "groundedOffsetY": 0.05500000000000016
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_047.png",
+      "offsetX": 0.1125,
+      "offsetY": 0.2025,
+      "groundedOffsetY": -0.029999999999999916
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_048.png",
+      "offsetX": 0.0825,
+      "offsetY": 0.09,
+      "groundedOffsetY": -0.17499999999999993
+    },
+    {
+      "sequence": "Mermaid_Swim_B",
+      "file": "Mermaid_Swim_B_049.png",
+      "offsetX": 0.09623749999998836,
+      "offsetY": -0.07,
+      "groundedOffsetY": -0.3799999999999999
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_000.png",
+      "offsetX": 0.0725,
+      "offsetY": 0.28,
+      "groundedOffsetY": -0.21499999999999986
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_001.png",
+      "offsetX": 0.0925,
+      "offsetY": 0.2375,
+      "groundedOffsetY": -0.2799999999999999
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_002.png",
+      "offsetX": 0.0925,
+      "offsetY": 0.2375,
+      "groundedOffsetY": -0.2799999999999999
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_003.png",
+      "offsetX": 0.06,
+      "offsetY": 0.4025,
+      "groundedOffsetY": -0.014999999999999902
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_004.png",
+      "offsetX": 0.0225,
+      "offsetY": 0.48186249999998837,
+      "groundedOffsetY": 0.06500000000000017
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_005.png",
+      "offsetX": 0.04775000000001455,
+      "offsetY": 0.52,
+      "groundedOffsetY": 0.14500000000000002
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_006.png",
+      "offsetX": 0.03,
+      "offsetY": 0.5125,
+      "groundedOffsetY": 0.125
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_007.png",
+      "offsetX": 0.055,
+      "offsetY": 0.5175,
+      "groundedOffsetY": 0.16000000000000014
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_008.png",
+      "offsetX": 0.002500000000010232,
+      "offsetY": 0.44,
+      "groundedOffsetY": 0.125
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_009.png",
+      "offsetX": 0.035,
+      "offsetY": 0.2325,
+      "groundedOffsetY": -0.10499999999999987
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_010.png",
+      "offsetX": 0.09,
+      "offsetY": -0.0425,
+      "groundedOffsetY": -0.30499999999999994
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_011.png",
+      "offsetX": 0.0675,
+      "offsetY": -0.0275,
+      "groundedOffsetY": -0.10999999999999988
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_012.png",
+      "offsetX": 0.0525,
+      "offsetY": 0.085,
+      "groundedOffsetY": 0.2200000000000002
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_013.png",
+      "offsetX": 0.1325,
+      "offsetY": 0.07,
+      "groundedOffsetY": 0.2450000000000001
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_014.png",
+      "offsetX": 0.53,
+      "offsetY": 0.07,
+      "groundedOffsetY": 0.2550000000000001
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_015.png",
+      "offsetX": 0.5575,
+      "offsetY": 0.0675,
+      "groundedOffsetY": 0.25
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_016.png",
+      "offsetX": 0.5175,
+      "offsetY": 0.07,
+      "groundedOffsetY": 0.25
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_017.png",
+      "offsetX": 0.7825,
+      "offsetY": 0.0725,
+      "groundedOffsetY": 0.25
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_018.png",
+      "offsetX": 0.7975,
+      "offsetY": 0.08,
+      "groundedOffsetY": 0.25
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_019.png",
+      "offsetX": 0.745,
+      "offsetY": 0.0825,
+      "groundedOffsetY": 0.25
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_020.png",
+      "offsetX": 0.64,
+      "offsetY": 0.0825,
+      "groundedOffsetY": 0.2450000000000001
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_021.png",
+      "offsetX": 0.665,
+      "offsetY": 0.0825,
+      "groundedOffsetY": 0.2450000000000001
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_022.png",
+      "offsetX": 0.725,
+      "offsetY": 0.0825,
+      "groundedOffsetY": 0.2450000000000001
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_023.png",
+      "offsetX": 0.7,
+      "offsetY": 0.075,
+      "groundedOffsetY": 0.2350000000000001
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_024.png",
+      "offsetX": 0.735,
+      "offsetY": 0.07,
+      "groundedOffsetY": 0.2250000000000001
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_025.png",
+      "offsetX": 0.735,
+      "offsetY": 0.0675,
+      "groundedOffsetY": 0.21500000000000008
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_026.png",
+      "offsetX": 0.7275,
+      "offsetY": 0.065,
+      "groundedOffsetY": 0.20000000000000018
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_027.png",
+      "offsetX": 0.7575,
+      "offsetY": 0.0575,
+      "groundedOffsetY": 0.17500000000000004
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_028.png",
+      "offsetX": 0.7625,
+      "offsetY": -0.0375,
+      "groundedOffsetY": -0.029999999999999916
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_029.png",
+      "offsetX": 0.7725,
+      "offsetY": -0.0425,
+      "groundedOffsetY": -0.05499999999999994
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_030.png",
+      "offsetX": 0.635,
+      "offsetY": -0.2125,
+      "groundedOffsetY": -0.4149999999999999
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_031.png",
+      "offsetX": 0.5025,
+      "offsetY": -0.155,
+      "groundedOffsetY": -0.30999999999999994
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_032.png",
+      "offsetX": 0.3225,
+      "offsetY": -0.085,
+      "groundedOffsetY": -0.17999999999999994
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_033.png",
+      "offsetX": -0.36,
+      "offsetY": -0.03,
+      "groundedOffsetY": -0.05999999999999994
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_034.png",
+      "offsetX": -0.3975,
+      "offsetY": 0.0125,
+      "groundedOffsetY": 0.030000000000000027
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_035.png",
+      "offsetX": -0.36,
+      "offsetY": 0.04,
+      "groundedOffsetY": 0.11499999999999999
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_036.png",
+      "offsetX": -0.315,
+      "offsetY": 0.025,
+      "groundedOffsetY": 0.10000000000000009
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_037.png",
+      "offsetX": -0.225,
+      "offsetY": -0.07,
+      "groundedOffsetY": 0.11499999999999999
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_038.png",
+      "offsetX": 0.145,
+      "offsetY": 0.075,
+      "groundedOffsetY": 0.2200000000000002
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_039.png",
+      "offsetX": 0.15,
+      "offsetY": 0.09,
+      "groundedOffsetY": 0.24
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_040.png",
+      "offsetX": 0.1325,
+      "offsetY": 0.14,
+      "groundedOffsetY": 0.2350000000000001
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_041.png",
+      "offsetX": 0.125,
+      "offsetY": 0.175,
+      "groundedOffsetY": 0.18500000000000005
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_042.png",
+      "offsetX": 0.1725,
+      "offsetY": 0.22,
+      "groundedOffsetY": 0.15500000000000003
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_043.png",
+      "offsetX": 0.27046249999999417,
+      "offsetY": 0.25,
+      "groundedOffsetY": 0.14000000000000012
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_044.png",
+      "offsetX": 0.325,
+      "offsetY": 0.215,
+      "groundedOffsetY": 0.14000000000000012
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_045.png",
+      "offsetX": 0.3914125000000058,
+      "offsetY": 0.1175,
+      "groundedOffsetY": 0.14000000000000012
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_046.png",
+      "offsetX": 0.41492500000000293,
+      "offsetY": 0.055,
+      "groundedOffsetY": 0.14000000000000012
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_047.png",
+      "offsetX": 0.3516625000000022,
+      "offsetY": 0.0125,
+      "groundedOffsetY": 0.14000000000000012
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_048.png",
+      "offsetX": -0.0025,
+      "offsetY": -0.0125,
+      "groundedOffsetY": 0.14000000000000012
+    },
+    {
+      "sequence": "Mermaid_To_Human",
+      "file": "Mermaid_To_Human_049.png",
+      "offsetX": 0.0025,
+      "offsetY": -0.0175,
+      "groundedOffsetY": 0.14000000000000012
+    }
+  ]
+}
