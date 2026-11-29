@@ -16,4 +16,4 @@ This repository includes the gameplay code, principal Unity scenes, project sett
 
 ## AI use
 
-Generative AI assisted with code and visual assets, including climbing animation artwork. The full disclosure and asset credits are under review.
+Generative AI assisted with parts of development, including programming, art and animation, sound, writing, game design, and testing. Asset credits remain under review.
