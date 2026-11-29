@@ -8,7 +8,7 @@ Play in your browser: https://yfchen0718.itch.io/tideshift
 
 Open this repository in Unity 6000.6.9f1 using Unity Hub. Open `Assets/Scenes/Tideshift_Tidewatch_Intro.unity` to start at the Tidewatch station. The project contains the main scenes, gameplay source, project configuration, game art, sound effects, and supporting text and font assets. Tutorial and other videos are intentionally excluded.
 
-The main scenes' local asset references were checked against the repository; a fresh-clone Unity import has not yet been verified. Asset provenance and attribution are documented in [ASSET_PROVENANCE.md](ASSET_PROVENANCE.md) and remain under review.
+A fresh clone was imported and compiled in Unity 6000.6.9f1 in batch mode. Unity reserialized the URP global settings asset during import. The browser build has also been played through to the ending. Asset provenance and attribution are documented in [ASSET_PROVENANCE.md](ASSET_PROVENANCE.md) and remain under review.
 
 ## Controls
 
