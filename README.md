@@ -2,18 +2,20 @@
 
 TIDESHIFT is a 2D tide-shifting puzzle adventure by Eddie C, created for [GitHub Game Off 2026](https://itch.io/jam/game-off-2026). This version contains the first level only.
 
-Tala explores a coastal ruin, changes between human and mermaid forms, and seeks three memory shells. The playable browser build is being prepared on itch.io.
+Play in your browser: https://yfchen0718.itch.io/tideshift
 
-## Source status
+## Unity project
 
-This repository includes the gameplay code, principal Unity scenes, project settings, and project asset metadata and configuration. **The repository is incomplete:** artwork, audio, fonts and other binary dependencies are not yet included, so it cannot currently be opened as a fully working Unity project. The project uses Unity 6000.6.9f1. See [ASSET_PROVENANCE.md](ASSET_PROVENANCE.md) for the outstanding asset and license review. Tutorial and other videos are intentionally excluded.
+Open this repository in Unity 6000.6.9f1 using Unity Hub. Open `Assets/Scenes/Tideshift_Tidewatch_Intro.unity` to start at the Tidewatch station. The project contains the main scenes, gameplay source, project configuration, game art, sound effects, and supporting text and font assets. Tutorial and other videos are intentionally excluded.
+
+The main scenes' local asset references were checked against the repository; a fresh-clone Unity import has not yet been verified. Asset provenance and attribution are documented in [ASSET_PROVENANCE.md](ASSET_PROVENANCE.md) and remain under review.
 
 ## Controls
 
 - A / D: move; W or Space: jump; WASD: swim.
 - E: interact or grab/release a vine; W / S: climb; A or D + Space: leap from a vine.
-- Shift: Tide Dash underwater after unlocking it; R: return to the checkpoint.
+- Shift: Tide Dash underwater after unlocking it; R: return to the checkpoint. RESTART starts a new run.
 
 ## AI use
 
-Generative AI assisted with parts of development, including programming, art and animation, sound, writing, game design, and testing. Asset credits remain under review.
+Generative AI assisted with parts of development, including programming, art and animation, sound, writing, game design, and testing.
