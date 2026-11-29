@@ -22,3 +22,19 @@
 *.mdb
 *.opendb
 *.VC.db
+
+# The creator requested that videos not be uploaded.
+*.mp4
+*.mov
+*.webm
+*.ogv
+*.mkv
+*.avi
+*.m4v
+*.mp4.meta
+*.mov.meta
+*.webm.meta
+*.ogv.meta
+*.mkv.meta
+*.avi.meta
+*.m4v.meta
